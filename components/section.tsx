@@ -25,7 +25,7 @@ export function Section({
 }: SectionProps) {
   if (variant === 'image-text' || variant === 'image-text-reverse') {
     return (
-      <section id={id} className="py-20 bg-background">
+      <section id={id} className="py-20 bg-gradient-to-b from-white to-blue-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div
             className={`grid grid-cols-1 md:grid-cols-2 gap-12 items-center ${
@@ -80,7 +80,7 @@ export function Section({
   }
 
   return (
-    <section id={id} className="py-20 bg-background border-t border-border">
+    <section id={id} className="py-20 bg-gradient-to-b from-blue-50 to-white border-t border-border">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-4xl font-bold text-foreground mb-6 text-balance">{title}</h2>
         {description1 && (

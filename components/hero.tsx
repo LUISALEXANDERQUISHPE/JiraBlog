@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 
 interface HeroProps {
   title: string;
@@ -11,12 +12,18 @@ export function Hero({ title, description }: HeroProps) {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-b from-background via-background to-muted/20 pt-16">
+    <section className="min-h-screen flex items-center justify-center bg-gradient-to-b from-white via-blue-50 to-white pt-16">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div 
-          className="mb-8 h-64 w-full bg-muted rounded-lg flex items-center justify-center text-muted-foreground"
-          style={{ backgroundImage: "url('/Jira.gif')", backgroundSize: 'cover', backgroundRepeat: 'no-repeat', backgroundPosition: 'center' }}
+          className="mb-8 h-40 w-48 bg-muted rounded-lg overflow-hidden relative mx-auto"
         >
+          <Image 
+            src="/jira.gif" 
+            alt="Jira" 
+            fill
+            className="object-cover"
+            priority
+          />
         </div>
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 leading-tight text-balance bg-gradient-to-r from-blue-800 to-cyan-400 bg-clip-text text-transparent">
           {title}
